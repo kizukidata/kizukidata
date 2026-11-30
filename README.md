@@ -27,7 +27,7 @@ Prices are Free-tier prices per 1,000 returned rows, from each Actor's Pricing t
 | [ATS Job Scraper](https://apify.com/kizukidata/ats-jobs) | an open job from Ashby, Greenhouse, Lever, Workable, SmartRecruiters or Recruitee boards with yearly pay and pay-transparency rule | $0.80 |
 | [Workday Jobs Scraper](https://apify.com/kizukidata/workday-jobs-scraper) | an open job from a public Workday careers site (past the 2,000-job limit): salary range, yearly pay, closing date, locations, description, new and closed jobs | $0.10 |
 | [UK Visa Sponsor Jobs Scraper](https://apify.com/kizukidata/uk-visa-sponsor-jobs) | a UK job ad from a company job board you name, matched to the Home Office sponsor register: visa routes, rating | $0.50 |
-| [Canada LMIA Employers Scraper](https://apify.com/kizukidata/canada-lmia-employers) | an employer with a positive LMIA, by occupation, province and program stream, from Canada's open data | $0.65 |
+| [LMIA Employers Canada](https://apify.com/kizukidata/canada-lmia-employers) | an employer with a positive LMIA, by occupation, province and program stream, from Canada's open data | $0.65 |
 
 With `onlyNewItems` on jobs and `onlyChanges` on company pages, a daily run returns the postings and the profile changes since the previous run.
 
@@ -35,7 +35,7 @@ With `onlyNewItems` on jobs and `onlyChanges` on company pages, a daily run retu
 
 | Actor | One row is | Per 1,000 rows |
 |---|---|---|
-| [Website Tech Stack Detector](https://apify.com/kizukidata/website-tech-stack-detector) | a domain's CMS, shop platform, frameworks, analytics, ad pixel IDs, CDN, hosting, payments, mail host, DNS host and verified SaaS with evidence | $0.30 per 1,000 domains with a technology found |
+| [Website Technology Lookup](https://apify.com/kizukidata/website-tech-stack-detector) | a domain's CMS, shop platform, frameworks, analytics, ad pixel IDs, CDN, hosting, payments, mail host, DNS host and verified SaaS with evidence | $0.30 per 1,000 domains with a technology found |
 | [Website Contact Scraper](https://apify.com/kizukidata/website-contact-intelligence) | a company domain's published emails, phones, social profiles, contact forms, booking links, DNS mail setup and ad pixels | $0.75 per 1,000 domains with a contact |
 | [Google Maps Email & Contact Extractor](https://apify.com/kizukidata/google-maps-contact-enricher) | a Google Maps place enriched with website emails, phones, socials, contact forms, booking links and DNS mail setup | $0.75 per 1,000 domains with a contact |
 | [YouTube Email Scraper](https://apify.com/kizukidata/youtube-creator-contact-scraper) | a YouTube creator's emails from the description, link-in-bio page and website, plus socials, contact forms, booking links and ad pixels | $2.40 per 1,000 channels with a contact |
@@ -44,7 +44,7 @@ With `onlyNewItems` on jobs and `onlyChanges` on company pages, a daily run retu
 
 | Actor | One row is | Per 1,000 rows |
 |---|---|---|
-| [EU Tenders Scraper (TED)](https://apify.com/kizukidata/eu-tenders) | an EU tender notice: buyer, CPV codes, deadline, estimated value when published, links to the notice | $0.80 |
+| [EU Public Procurement Tenders (TED)](https://apify.com/kizukidata/eu-tenders) | an EU tender notice: buyer, CPV codes, deadline, estimated value when published, links to the notice | $0.80 |
 
 ### YouTube
 
@@ -70,14 +70,14 @@ With `onlyNewItems` on jobs and `onlyChanges` on company pages, a daily run retu
 | [Google News Scraper](https://apify.com/kizukidata/google-news-feed) | an article: title, outlet, publication time, the outlet's own article URL | $1.36 |
 | [Telegram Channel Scraper](https://apify.com/kizukidata/telegram-channel-feed) | a public channel post: text, time, views, reactions, media | $0.28 |
 | [Bluesky Scraper](https://apify.com/kizukidata/bluesky-monitor) | a Bluesky post found by keyword or account, or an account's follower counts with the change since the last run | $0.73 |
-| [WeChat Article Scraper](https://apify.com/kizukidata/wechat-article-reader) | a WeChat Official Account article: title, account, author, publish time, the Original mark, full text, Markdown and image URLs | $1.60 |
+| [WeChat Official Account Articles](https://apify.com/kizukidata/wechat-article-reader) | a WeChat Official Account article: title, account, author, publish time, the Original mark, full text, Markdown and image URLs | $1.60 |
 
 ### Japan and Korea
 
 | Actor | One row is | Per 1,000 rows |
 |---|---|---|
-| [note.com Scraper](https://apify.com/kizukidata/note-articles-feed) | a note.com article: title, likes, comments, hashtags, paid price | $1.21 |
-| [Naver Blog Scraper](https://apify.com/kizukidata/naver-blog-feed) | a public Naver Blog post: title, publish time, Korean body text, original-size images, tags, comment and sympathy counts | $0.40 |
+| [note.com Articles Scraper](https://apify.com/kizukidata/note-articles-feed) | a note.com article: title, likes, comments, hashtags, paid price | $1.21 |
+| [Naver Blog Scraper & Monitor](https://apify.com/kizukidata/naver-blog-feed) | a public Naver Blog post: title, publish time, Korean body text, original-size images, tags, comment and sympathy counts | $0.40 |
 
 ### Ads and sponsors
 
@@ -86,7 +86,7 @@ With `onlyNewItems` on jobs and `onlyChanges` on company pages, a daily run retu
 | [TikTok Ads Library Scraper](https://apify.com/kizukidata/tiktok-ads-monitor) | an ad in the EU TikTok Ad Library, marked NEW, ACTIVE, SCALING or STOPPED against your previous run | $0.33 |
 | [TikTok Creative Center Scraper](https://apify.com/kizukidata/tiktok-creative-trends) | a top-performing TikTok ad or trending hashtag across 73 countries, with rank changes | $0.64 |
 | [Google Ads Transparency Scraper](https://apify.com/kizukidata/google-ads-transparency-scraper) | a Google Ads Transparency Center creative with advertiser, format, copy, regions and EEA/US reach | $0.95 |
-| [Podcast Sponsors](https://apify.com/kizukidata/podcast-sponsors) | a sponsor named in a podcast episode's show notes: name, domain, promo code, the evidence line | $3.20 |
+| [Podcast Sponsor Tracker](https://apify.com/kizukidata/podcast-sponsors) | a sponsor named in a podcast episode's show notes: name, domain, promo code, the evidence line | $3.20 |
 
 ### E-commerce and AI agents
 
@@ -109,7 +109,7 @@ With `onlyNewItems` on jobs and `onlyChanges` on company pages, a daily run retu
 |---|---|---|
 | [PDF to Markdown Extractor](https://apify.com/kizukidata/pdf-to-markdown) | a PDF as page-numbered Markdown (`## Page N`) | $1.60 |
 | [URL to Markdown](https://apify.com/kizukidata/url-to-markdown) | a page's main content as Markdown, menus and footers dropped | $0.33 |
-| [MCP Server Registry Scraper](https://apify.com/kizukidata/mcp-server-directory) | a public MCP server merged from the MCP Registry, Smithery and awesome-mcp-servers: repository, package, transport, version, new or removed | $0.36 |
+| [MCP Registry & Server Directory Scraper](https://apify.com/kizukidata/mcp-server-directory) | a public MCP server merged from the MCP Registry, Smithery and awesome-mcp-servers: repository, package, transport, version, new or removed | $0.36 |
 
 Each Actor's page on Apify Store has its input fields, its output fields and its price. A scan without a text layer, a page that needs JavaScript, a blocked job page and an unknown channel are all reported with the reason and cost nothing per item.
 
