@@ -16,16 +16,16 @@ You pay for rows that carry data. A run that finds nothing has no per-row charge
 
 ## Actors
 
-Prices are Free-tier prices per 1,000 returned rows, from each Actor's Pricing tab on 26 November 2026. A higher Apify plan lowers the row price.
+Prices are Free-tier prices per 1,000 returned rows, from each Actor's Pricing tab on 2 December 2026 (five Actors noted below move to scheduled rates on 15 December 2026, with launch rates shown through 14 December 2026). A higher Apify plan lowers the row price.
 
 ### Hiring and work visas
 
 | Actor | One row is | Per 1,000 rows |
 |---|---|---|
-| [LinkedIn Jobs Scraper](https://apify.com/kizukidata/linkedin-jobs-feed) | a public LinkedIn job posting: title, company, location, posted date, pay range, seniority, applicants | $0.33 |
-| [LinkedIn Company Scraper & Change Monitor](https://apify.com/kizukidata/linkedin-company-monitor) | a company page, or with `onlyChanges` a company whose fields moved, with the old and new value | $1.29 |
-| [ATS Job Scraper](https://apify.com/kizukidata/ats-jobs) | an open job from Ashby, Greenhouse, Lever, Workable, SmartRecruiters or Recruitee boards with yearly pay and pay-transparency rule | $0.80 |
-| [Workday Jobs Scraper](https://apify.com/kizukidata/workday-jobs-scraper) | an open job from a public Workday careers site (past the 2,000-job limit): salary range, yearly pay, closing date, locations, description, new and closed jobs | $0.10 |
+| [LinkedIn Jobs Scraper](https://apify.com/kizukidata/linkedin-jobs-feed) | a public LinkedIn job posting: title, company, location, posted date, pay range, seniority, applicants | $1.40 |
+| [LinkedIn Company Scraper & Change Monitor](https://apify.com/kizukidata/linkedin-company-monitor) | a company page, or with `onlyChanges` a company whose fields moved, with the old and new value | $2.00 |
+| [ATS Job Scraper](https://apify.com/kizukidata/ats-jobs) | an open job from Ashby, Greenhouse, Lever, Workable, SmartRecruiters or Recruitee boards with yearly pay and pay-transparency rule | $1.80 |
+| [Workday Jobs Scraper](https://apify.com/kizukidata/workday-jobs-scraper) | an open job from a public Workday careers site (past the 2,000-job limit): salary range, yearly pay, closing date, locations, description, new and closed jobs | $1.20 |
 | [UK Visa Sponsor Jobs Scraper](https://apify.com/kizukidata/uk-visa-sponsor-jobs) | a UK job ad from a company job board you name, matched to the Home Office sponsor register: visa routes, rating | $0.50 |
 | [LMIA Employers Canada](https://apify.com/kizukidata/canada-lmia-employers) | an employer with a positive LMIA, by occupation, province and program stream, from Canada's open data | $0.65 |
 
@@ -36,9 +36,9 @@ With `onlyNewItems` on jobs and `onlyChanges` on company pages, a daily run retu
 | Actor | One row is | Per 1,000 rows |
 |---|---|---|
 | [Website Technology Lookup](https://apify.com/kizukidata/website-tech-stack-detector) | a domain's CMS, shop platform, frameworks, analytics, ad pixel IDs, CDN, hosting, payments, mail host, DNS host and verified SaaS with evidence | $0.30 per 1,000 domains with a technology found |
-| [Website Contact Scraper](https://apify.com/kizukidata/website-contact-intelligence) | a company domain's published emails, phones, social profiles, contact forms, booking links, DNS mail setup and ad pixels | $0.75 per 1,000 domains with a contact |
-| [Google Maps Email & Contact Extractor](https://apify.com/kizukidata/google-maps-contact-enricher) | a Google Maps place enriched with website emails, phones, socials, contact forms, booking links and DNS mail setup | $0.75 per 1,000 domains with a contact |
-| [YouTube Email Scraper](https://apify.com/kizukidata/youtube-creator-contact-scraper) | a YouTube creator's emails from the description, link-in-bio page and website, plus socials, contact forms, booking links and ad pixels | $2.40 per 1,000 channels with a contact |
+| [Website Contact Scraper](https://apify.com/kizukidata/website-contact-intelligence) | a company domain's published emails, phones, social profiles, contact forms, booking links, DNS mail setup and ad pixels | $1.30 per 1,000 domains with a contact |
+| [Google Maps Email & Contact Extractor](https://apify.com/kizukidata/google-maps-contact-enricher) | a Google Maps place enriched with website emails, phones, socials, contact forms, booking links and DNS mail setup | $1.50 per 1,000 domains with a contact |
+| [YouTube Email Scraper](https://apify.com/kizukidata/youtube-creator-contact-scraper) | a YouTube creator's emails from the description, link-in-bio page and website, plus socials, contact forms, booking links and ad pixels | $3.50 per 1,000 channels with a contact from 2026-12-15 ($2.40 through 2026-12-14) |
 
 ### Public tenders
 
@@ -50,10 +50,10 @@ With `onlyNewItems` on jobs and `onlyChanges` on company pages, a daily run retu
 
 | Actor | One row is | Per 1,000 rows |
 |---|---|---|
-| [YouTube Channel Scraper & Monitor](https://apify.com/kizukidata/youtube-channel-monitor) | a channel, a video or a comment | $0.24 |
+| [YouTube Channel Scraper & Monitor](https://apify.com/kizukidata/youtube-channel-monitor) | a channel, a video or a comment | $0.50 from 2026-12-15 ($0.24 through 2026-12-14); optional transcripts $1.00 per 1,000 from 2026-12-15 (free through 2026-12-14) |
 | [YouTube Comments Scraper](https://apify.com/kizukidata/youtube-comments-scraper) | a top or newest comment or reply row from videos, Shorts and channels | $0.20 |
 | [YouTube Playlist Scraper](https://apify.com/kizukidata/youtube-playlist-chapters-scraper) | a playlist video with chapters, most replayed moments and an optional transcript | $0.50 ($1.50 per 1,000 transcripts) |
-| [YouTube Shorts Scraper](https://apify.com/kizukidata/youtube-shorts-search) | a YouTube Short by keyword, channel or URL with view counts, hashtags and an optional transcript | $0.80 ($0.60 per 1,000 transcripts) |
+| [YouTube Shorts Scraper](https://apify.com/kizukidata/youtube-shorts-search) | a YouTube Short by keyword, channel or URL with view counts, hashtags and an optional transcript | $1.00 ($1.00 per 1,000 transcripts) from 2026-12-15 ($0.80 / $0.60 through 2026-12-14) |
 | [YouTube Transcript Scraper](https://apify.com/kizukidata/youtube-transcripts) | a video's captions: chapter-aware Markdown, timed segments, SRT/VTT and RAG chunks | $1.50 |
 
 ### Social and news
@@ -62,8 +62,8 @@ With `onlyNewItems` on jobs and `onlyChanges` on company pages, a daily run retu
 |---|---|---|
 | [Instagram Post & Reel Details Scraper](https://apify.com/kizukidata/instagram-post-reel-details) | a public Instagram post, carousel or Reel: caption, hashtags, likes, comments, audio, media URLs, Reel plays and creator stats (no login) | $1.10 |
 | [Instagram Reels Transcript Scraper](https://apify.com/kizukidata/instagram-reels-transcript) | a public Instagram Reel's spoken transcript, hooks, audio details and engagement stats (no login) | $4.20 |
-| [Threads Scraper](https://apify.com/kizukidata/threads-scraper) | a public Threads post, reply, repost or search result, or a public profile with followers and bio (no login) | $1.60 per 1,000 posts; $3.20 per 1,000 profiles |
-| [TikTok Trending Sounds Scraper](https://apify.com/kizukidata/tiktok-trending-sounds-scraper) | a trending TikTok sound or song by country and Explore category with plays, likes, freshness, commercial-use flag and rank changes (no login) | $0.79 (+ $0.006 per 100 fresh sampled videos; no sample fee when a run reuses a sample already paid for that UTC day) |
+| [Threads Scraper](https://apify.com/kizukidata/threads-scraper) | a public Threads post, reply, repost or search result, or a public profile with followers and bio (no login) | $1.90 per 1,000 posts from 2026-12-15 ($1.60 through 2026-12-14); $3.20 per 1,000 profiles |
+| [TikTok Trending Sounds Scraper](https://apify.com/kizukidata/tiktok-trending-sounds-scraper) | a trending TikTok sound or song by country and Explore category with plays, likes, freshness, commercial-use flag and rank changes (no login) | $2.50 (+ $0.01 per 100 fresh sampled videos; no sample fee when a run reuses a sample already paid for that UTC day) |
 | [Reddit Scraper](https://apify.com/kizukidata/reddit-scraper) | a public Reddit post by subreddit, URL, author or keyword, with optional comment trees | $0.80 ($0.60 per 1,000 comments) |
 | [Reddit Comments Scraper](https://apify.com/kizukidata/reddit-comments-scraper) | a nested Reddit comment or LLM-ready Markdown thread | $0.60 ($0.80 per 1,000 posts) |
 | [Reddit User & Subreddit Scraper](https://apify.com/kizukidata/reddit-user-subreddit-scraper) | a Reddit user's posts and comments, or a subreddit's rules and newest posts | $1.25 |
@@ -83,8 +83,8 @@ With `onlyNewItems` on jobs and `onlyChanges` on company pages, a daily run retu
 
 | Actor | One row is | Per 1,000 rows |
 |---|---|---|
-| [TikTok Ads Library Scraper](https://apify.com/kizukidata/tiktok-ads-monitor) | an ad in the EU TikTok Ad Library, marked NEW, ACTIVE, SCALING or STOPPED against your previous run | $0.33 |
-| [TikTok Creative Center Scraper](https://apify.com/kizukidata/tiktok-creative-trends) | a top-performing TikTok ad or trending hashtag across 73 countries, with rank changes | $0.64 |
+| [TikTok Ads Library Scraper](https://apify.com/kizukidata/tiktok-ads-monitor) | an ad in the EU TikTok Ad Library, marked NEW, ACTIVE, SCALING or STOPPED against your previous run | $0.49 |
+| [TikTok Creative Center Scraper](https://apify.com/kizukidata/tiktok-creative-trends) | a top-performing TikTok ad or trending hashtag across 73 countries, with rank changes | $1.40 from 2026-12-15 ($0.64 through 2026-12-14) |
 | [Google Ads Transparency Scraper](https://apify.com/kizukidata/google-ads-transparency-scraper) | a Google Ads Transparency Center creative with advertiser, format, copy, regions and EEA/US reach | $0.95 |
 | [Podcast Sponsor Tracker](https://apify.com/kizukidata/podcast-sponsors) | a sponsor named in a podcast episode's show notes: name, domain, promo code, the evidence line | $3.20 |
 
@@ -108,7 +108,7 @@ With `onlyNewItems` on jobs and `onlyChanges` on company pages, a daily run retu
 | Actor | One row is | Per 1,000 rows |
 |---|---|---|
 | [PDF to Markdown Extractor](https://apify.com/kizukidata/pdf-to-markdown) | a PDF as page-numbered Markdown (`## Page N`) | $1.60 |
-| [URL to Markdown](https://apify.com/kizukidata/url-to-markdown) | a page's main content as Markdown, menus and footers dropped | $0.33 |
+| [URL to Markdown](https://apify.com/kizukidata/url-to-markdown) | a page's main content as Markdown, menus and footers dropped | $0.80 |
 | [MCP Registry & Server Directory Scraper](https://apify.com/kizukidata/mcp-server-directory) | a public MCP server merged from the MCP Registry, Smithery and awesome-mcp-servers: repository, package, transport, version, new or removed | $0.36 |
 
 Each Actor's page on Apify Store has its input fields, its output fields and its price. A scan without a text layer, a page that needs JavaScript, a blocked job page and an unknown channel are all reported with the reason and cost nothing per item.
@@ -159,7 +159,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/kizukidata~url-to-markdown/run-sy
 ## 日本語の要点
 
 - Kizuki は Apify Store で公開データを 1 行 1 件の表にする Actor を 41 本公開しています。用途ごとに、採用とビザ（LinkedIn・ATS・Workday・UK ビザ・カナダ LMIA）、企業データ・連絡先・技術構成（Website Tech Stack・Website Contact・Google Maps Contact・YouTube クリエイター連絡先）、公共入札（EU TED）、YouTube（チャンネル・コメント・プレイリスト・Shorts・字幕）、SNS とニュース（Instagram・Threads・TikTok トレンド音源・Reddit・Google News・Telegram・Bluesky・WeChat）、日本と韓国（note・Naver Blog）、広告とスポンサー（TikTok・Google Ads・ポッドキャスト）、EC と AI エージェント（AliExpress・Taobao・Goofish・UCP）、旅行（Google Flights）、LLM 向け（PDF・Web・MCP サーバー一覧）に分けています。
-- 課金は返した行の数で決まります（表は Free の段の 1,000 行あたり、2026-11-26 の時点。上の段のプランほど 1 行の値段は下がります。技術構成・連絡先・UCP の確かめは該当データが見つかった行だけが対象、AliExpress の `onlyChanges` 未変化確認は 1,000 件 $0.65、TikTok トレンド音源のサンプリングは新しく読んだ 100 動画あたり $0.006 で、同じ日（UTC）の支払い済みのサンプルを使い回す run には掛かりません）。入力を処理して 0 件だったときは 1 件あたりの課金はありません。失敗も 1 件あたりの課金はありません。走らせるたびに Apify の起動料（1 GB ごとに USD 0.00005、1 GB 未満でも 1 回分。既定のメモリは各 Actor の頁）がかかります。
+- 課金は返した行の数で決まります（表は Free の段の 1,000 行あたり、2026-12-02 の時点（表に 2026-12-15 とある 5 本は同日から新料金、2026-12-14 までは旧ローンチ料金）。上の段のプランほど 1 行の値段は下がります。技術構成・連絡先・UCP の確かめは該当データが見つかった行だけが対象、AliExpress の `onlyChanges` 未変化確認は 1,000 件 $0.65、TikTok トレンド音源のサンプリングは新しく読んだ 100 動画あたり $0.01 で、同じ日（UTC）の支払い済みのサンプルを使い回す run には掛かりません）。入力を処理して 0 件だったときは 1 件あたりの課金はありません。失敗も 1 件あたりの課金はありません。走らせるたびに Apify の起動料（1 GB ごとに USD 0.00005、1 GB 未満でも 1 回分。既定のメモリは各 Actor の頁）がかかります。
 - MCP のまとめを公式の MCP Registry に置いています。`https://mcp.apify.com?tools=...` の形で、使う Actor だけを AI エージェントに読み込ませられます。
 - 非公式です。Apify・LinkedIn・Workday・Google・YouTube・Meta・Instagram・Threads・Reddit・Telegram・Bluesky・TikTok・note・Naver・Tencent・Alibaba・AliExpress・Taobao・Goofish・UCP のプロジェクト・MCP のプロジェクト・Smithery・awesome-mcp-servers の管理者、そのほかデータを読む先のサイトや公的機関とは関係なく、承認も受けていません。
 - 使い方の例（curl・Python・JavaScript・MCP・n8n）は kizukidata/examples にあります（MIT）。
